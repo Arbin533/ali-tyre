@@ -14,7 +14,7 @@ nav{
     align-items:center;
 
     padding:15px 50px;
-    background-color:white;
+    background-color:rgb(209, 210, 219);
 }
 
 nav h2{
@@ -292,7 +292,6 @@ nav a{
 nav a:hover{
     opacity:0.7;
 }
-
 
 
 
